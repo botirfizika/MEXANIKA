@@ -1,1 +1,1 @@
-# MEXANIKA
+# mexanika
